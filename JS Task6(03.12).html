@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Task(Day6)</title>
+</head>
+<body>
+<h1>Task 1</h1>
+<h2>Create an array of 5 student names</h2>
+<script>
+       let students = ["Arun", "Bala", "Divya", "Karthik", "Sana"];
+       document.write(students);
+</script>
+<hr>
+<h1>Task 2</h1>
+<h2>Add a new student name to the array using push()</h2>
+<script>
+     students.push("Meena");
+    document.write("After push:", students);
+</script><hr>
+
+<h1>Task 3</h1>
+<h2>Remove the last student using pop()</h2>
+<script>
+    students.pop();
+    document.write(" After pop:", students);
+</script><hr>
+
+<h1>Task 4</h1>
+<h2>Use map() to convert all names to uppercase</h2>
+<script>
+     let upperNames = students.map(name => name.toUpperCase());
+    document.write(" Uppercase names:", upperNames);
+</script><hr>
+
+<h1>Task 5</h1>
+<h2>Use filter() to get students whose names start with "A"</h2>
+<script>
+    let aNames = students.filter(name => name.startsWith("A"));
+    document.write( 'Names starting with "A":', aNames);
+</script><hr>
+
+<h1>Task 6</h1>
+<h2>Use forEach() to print each student name</h2>
+<script>
+    document.write(" Printing each student:");
+    students.forEach(name => console.log(name));
+</script><hr>
+
+<h1>Task 7</h1>
+<h2>Create an object for a book with properties (title, author, price)</h2>
+<script>
+    let book = {
+        title: "JavaScript Guide",
+        author: "John Doe",
+        price: 499
+    };
+    document.write("Book Object:", book);
+</script><hr>
+
+<h1>Task 8</h1>
+<h2>Use Object.keys() to get all book properties</h2>
+<script>
+     let Book = {
+        title: "JavaScript Guide",
+        author: "John Doe",
+        price: 499
+    };
+    document.write("Book Keys:", Object.keys(Book));
+</script><hr>
+
+<h1>Task 9</h1>
+<h2>Use Object.values() to get all book values</h2>
+<script>
+     let BOok = {
+        title: "JavaScript Guide",
+        author: "John Doe",
+        price: 499
+    };
+    document.write("Book Values:", Object.values(BOok));
+</script><hr>
+
+<h1>Task 10</h1>
+<h2>Add a new property genre to the book object</h2>
+<script>
+    let BOOk = {
+        title: "JavaScript Guide",
+        author: "John Doe",
+        price: 499
+    };
+     BOOk.genre = "Programming";
+    document.write(" After adding genre:",BOOk);
+</script><hr>
+
+<h1>Task 11</h1>
+<h2>Use delete to remove price from the book</h2>
+<script>
+     delete book.price;
+    document.write("After deleting price:", book);
+</script><hr>
+
+<h1>Task 12</h1>
+<h2>Merge a publisher object into the book object</h2>
+<script>
+     let publisher = {
+        publisherName: "TechBooks",
+        year: 2025
+    };
+    Object.assign(book, publisher);
+    console.log("After merging publisher:", book);
+</script><hr>
+
+<h1>Task 13</h1>
+<h2>Convert the book object into an array of key-value pairs using  Object.entries()</h2>
+<script>
+    let bookEntries = Object.entries(book);
+    console.log("Book as key-value pairs:", bookEntries);
+</script><hr>
+
+<h1>Task 14</h1>
+<h2>Create an array of 10 numbers and print only the odd numbers using filter()</h2>
+<script>
+   let numbers = [1, 12, 5, 7, 20, 15, 9, 2, 17, 3];
+    let oddNumbers = numbers.filter(num => num % 2 !== 0);
+    document.write(" Odd numbers:", oddNumbers); 
+</script><hr>
+
+<h1>Task 15</h1>
+<h2>Sort an array of student scores in descending order using sort() </h2>
+<script>
+     let scores = [45, 88, 76, 92, 54, 63];
+    scores.sort((a, b) => b - a); // descending
+    document.write("Scores sorted descending:", scores);
+</script>
+</body>
+</html>    
